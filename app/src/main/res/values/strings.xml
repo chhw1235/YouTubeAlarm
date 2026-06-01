@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YouTube Alarm</string>
+    <string name="set_alarm_title">Set Alarm Time</string>
+    <string name="set_alarm_btn">Set Alarm</string>
+    <string name="dismiss_alarm_btn">Dismiss Alarm</string>
+    <string name="alarm_set_msg">Alarm set for %1$s</string>
+    <string name="permission_rationale_msg">Notification and Exact Alarm permissions are required for the alarm to work properly.</string>
+    <string name="grant_permission_btn">Grant Permission</string>
+    <string name="youtube_url_hint">Enter YouTube Video ID or URL</string>
+</resources>

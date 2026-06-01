@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".AlarmActivity">
+
+    <!-- YouTube WebView -->
+    <WebView
+        android:id="@+id/webViewYouTube"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottomCardContainer"
+        app:layout_constraintVertical_weight="1"/>
+
+    <!-- Bottom Control Card -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bottomCardContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bottom_sheet"
+        android:padding="24dp"
+        android:elevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/ivVideoIcon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_play"
+            android:background="@drawable/bg_circle_day_selected"
+            android:backgroundTint="@color/primary_blue_light"
+            app:tint="@color/primary_blue"
+            android:padding="8dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/tvVideoTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="오늘의 랜덤 영상"
+            android:textSize="14sp"
+            android:textColor="@color/text_light"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/ivVideoIcon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/tvAlarmTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="07:30"
+            android:textSize="72sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            app:layout_constraintTop_toBottomOf="@id/tvVideoTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <LinearLayout
+            android:id="@+id/llSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/tvAlarmTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="화면을 보고 일어나세요"
+                android:textSize="14sp"
+                android:textColor="@color/text_dark"/>
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_sun"
+                app:tint="@color/sun_yellow"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <!-- Buttons Row -->
+        <LinearLayout
+            android:id="@+id/llButtons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="32dp"
+            app:layout_constraintTop_toBottomOf="@id/llSubtitle"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <!-- Snooze Button -->
+            <LinearLayout
+                android:id="@+id/btnSnooze"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_rounded_gray"
+                android:paddingVertical="16dp"
+                android:layout_marginEnd="8dp"
+                android:clickable="true"
+                android:focusable="true">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@android:drawable/ic_popup_sync" app:tint="@color/text_dark"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 다시 알림" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/text_dark"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5분 후" android:textSize="12sp" android:textColor="@color/text_light" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+
+            <!-- Dismiss Button -->
+            <LinearLayout
+                android:id="@+id/btnDismissAlarm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/bg_rounded_primary"
+                android:paddingVertical="16dp"
+                android:layout_marginStart="8dp"
+                android:clickable="true"
+                android:focusable="true">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_close" app:tint="@color/white"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 해제" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/white"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="알람 끄기" android:textSize="12sp" android:textColor="#B3FFFFFF" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </LinearLayout>
+        
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="위로 밀어 자세히 보기"
+            android:textSize="12sp"
+            android:textColor="@color/text_light"
+            android:layout_marginTop="16dp"
+            android:drawableTop="@android:drawable/arrow_up_float"
+            android:drawableTint="@color/text_light"
+            app:layout_constraintTop_toBottomOf="@id/llButtons"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

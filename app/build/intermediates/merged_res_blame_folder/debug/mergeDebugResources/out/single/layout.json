@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.youtubealarm.app-mergeDebugResources-30:/layout/activity_main.xml",
+        "source": "com.example.youtubealarm.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.youtubealarm.app-mergeDebugResources-30:/layout/activity_add_alarm.xml",
+        "source": "com.example.youtubealarm.app-main-33:/layout/activity_add_alarm.xml"
+    },
+    {
+        "merged": "com.example.youtubealarm.app-mergeDebugResources-30:/layout/activity_alarm.xml",
+        "source": "com.example.youtubealarm.app-main-33:/layout/activity_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-mergeDebugResources-30:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.youtubealarm.app-mergeDebugResources-30:/layout/item_alarm.xml",
+        "source": "com.example.youtubealarm.app-main-33:/layout/item_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-mergeDebugResources-30:\\layout\\activity_alarm.xml",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\layout\\activity_alarm.xml"
+    }
+]

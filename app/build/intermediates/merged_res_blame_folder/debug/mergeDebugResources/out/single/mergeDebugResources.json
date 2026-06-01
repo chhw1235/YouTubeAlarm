@@ -1,0 +1,134 @@
+[
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_nature.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_nature.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_emotion.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_emotion.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_play.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\layout_item_alarm.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\layout\\item_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\layout_activity_alarm.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\layout\\activity_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_bg_rounded_category_unselected.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\bg_rounded_category_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_stats.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_stats.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_sun.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_sun.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_youtube.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_youtube.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_bg_circle_day_selected.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\bg_circle_day_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_bg_circle_day_unselected.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\bg_circle_day_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_bg_rounded_category_selected.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\bg_rounded_category_selected.xml"
+    },
+    {
+        "merged": "com.example.youtubealarm.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.youtubealarm.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_bg_rounded_card.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\bg_rounded_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_bg_rounded_primary.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\bg_rounded_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_travel.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_travel.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_bg_rounded_gray.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\bg_rounded_gray.xml"
+    },
+    {
+        "merged": "com.example.youtubealarm.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.youtubealarm.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\layout_activity_add_alarm.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\layout\\activity_add_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_animal.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_animal.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-debug-31:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\chhw1\\.gradle\\daemon\\9.0.0\\com.example.youtubealarm.app-main-33:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    }
+]

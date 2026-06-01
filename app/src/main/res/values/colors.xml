@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_light_gray">#F5F6F8</color>
+    <color name="text_dark">#2C2C2C</color>
+    <color name="text_light">#8E8E93</color>
+    <color name="primary_blue">#28427B</color> <!-- For dismiss button, icons, toggle -->
+    <color name="primary_blue_light">#EAF0F8</color> <!-- For selected category background -->
+    <color name="btn_gray">#E5E5EA</color> <!-- For snooze button -->
+    <color name="divider_color">#E0E0E0</color>
+    <color name="sun_yellow">#FFB300</color>
+</resources>

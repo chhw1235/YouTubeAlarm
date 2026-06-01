@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarm_set_msg">%1$s 후 알람이 설정되었습니다.</string>
+    <string name="app_name">유튜브 알람</string>
+    <string name="dismiss_alarm_btn">알람 해제</string>
+    <string name="grant_permission_btn">권한 설정</string>
+    <string name="permission_rationale_msg">알람이 정상적으로 동작하려면 알림 및 정확한 알람 권한이 필요합니다.</string>
+    <string name="set_alarm_btn">알람 설정</string>
+    <string name="set_alarm_title">알람 시간 설정</string>
+    <string name="youtube_url_hint">YouTube 동영상 ID 또는 URL 입력</string>
+</resources>

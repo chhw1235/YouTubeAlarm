@@ -1,0 +1,210 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.youtubealarm"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 네트워크 통신 (YouTube API 호출 및 영상 재생) -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:7:22-76
+14
+15    <!-- 정확한 알람 실행 (Android 12+) -->
+16    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+16-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:10:5-79
+16-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:10:22-76
+17    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+17-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:11:5-74
+17-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:11:22-71
+18
+19    <!-- 화면 깨우기 및 잠금 화면 위로 표시 -->
+20    <uses-permission android:name="android.permission.WAKE_LOCK" />
+20-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:14:5-68
+20-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:14:22-65
+21    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+21-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:15:5-75
+21-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:15:22-72
+22
+23    <!-- Foreground Service -->
+24    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+24-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:18:5-77
+24-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:18:22-74
+25    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+25-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:19:5-92
+25-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:19:22-89
+26
+27    <!-- 알림 표시 권한 (Android 13+) -->
+28    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+28-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:22:5-77
+28-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:22:22-74
+29
+30    <!-- 백그라운드에서 액티비티 띄우기 (필요 시) -->
+31    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+31-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:25:5-78
+31-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:25:22-75
+32    <!-- 전체 화면 인텐트 (알람 화면 띄우기) -->
+33    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+33-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:27:5-81
+33-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:27:22-78
+34
+35    <permission
+35-->[androidx.core:core:1.12.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\273b38123171669110d5d9d58537a4cd\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+36        android:name="com.example.youtubealarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+36-->[androidx.core:core:1.12.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\273b38123171669110d5d9d58537a4cd\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+37        android:protectionLevel="signature" />
+37-->[androidx.core:core:1.12.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\273b38123171669110d5d9d58537a4cd\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+38
+39    <uses-permission android:name="com.example.youtubealarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+39-->[androidx.core:core:1.12.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\273b38123171669110d5d9d58537a4cd\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+39-->[androidx.core:core:1.12.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\273b38123171669110d5d9d58537a4cd\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+40
+41    <application
+41-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:29:5-69:19
+42        android:allowBackup="true"
+42-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:30:9-35
+43        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+43-->[androidx.core:core:1.12.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\273b38123171669110d5d9d58537a4cd\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+44        android:dataExtractionRules="@xml/data_extraction_rules"
+44-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:31:9-65
+45        android:debuggable="true"
+46        android:extractNativeLibs="false"
+47        android:fullBackupContent="@xml/backup_rules"
+47-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:32:9-54
+48        android:icon="@mipmap/ic_launcher"
+48-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:33:9-43
+49        android:label="@string/app_name"
+49-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:34:9-41
+50        android:roundIcon="@mipmap/ic_launcher_round"
+50-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:35:9-54
+51        android:supportsRtl="false"
+51-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:36:9-36
+52        android:testOnly="true"
+53        android:theme="@style/Theme.MaterialComponents.Light.NoActionBar" >
+53-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:37:9-74
+54        <activity
+54-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:40:9-47:20
+55            android:name="com.example.youtubealarm.MainActivity"
+55-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:41:13-41
+56            android:exported="true" >
+56-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:42:13-36
+57            <intent-filter>
+57-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:43:13-46:29
+58                <action android:name="android.intent.action.MAIN" />
+58-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:44:17-69
+58-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:44:25-66
+59
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:45:17-77
+60-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:45:27-74
+61            </intent-filter>
+62        </activity>
+63        <activity
+63-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:49:9-52:81
+64            android:name="com.example.youtubealarm.AddAlarmActivity"
+64-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:50:13-45
+65            android:exported="false"
+65-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:51:13-37
+66            android:theme="@style/Theme.MaterialComponents.Light.NoActionBar" />
+66-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:52:13-78
+67        <activity
+67-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:54:9-58:43
+68            android:name="com.example.youtubealarm.AlarmActivity"
+68-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:55:13-42
+69            android:exported="false"
+69-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:56:13-37
+70            android:showWhenLocked="true"
+70-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:57:13-42
+71            android:turnScreenOn="true" />
+71-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:58:13-40
+72
+73        <service
+73-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:60:9-63:61
+74            android:name="com.example.youtubealarm.AlarmService"
+74-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:61:13-41
+75            android:exported="false"
+75-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:62:13-37
+76            android:foregroundServiceType="mediaPlayback" />
+76-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:63:13-58
+77
+78        <receiver
+78-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:65:9-67:40
+79            android:name="com.example.youtubealarm.AlarmReceiver"
+79-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:66:13-42
+80            android:exported="false" />
+80-->C:\YouTubeAlarm\YouTubeAlarm\app\src\main\AndroidManifest.xml:67:13-37
+81
+82        <provider
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\0d4986914fdf6bde1752af76c15a615e\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+83            android:name="androidx.startup.InitializationProvider"
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\0d4986914fdf6bde1752af76c15a615e\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+84            android:authorities="com.example.youtubealarm.androidx-startup"
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\0d4986914fdf6bde1752af76c15a615e\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+85            android:exported="false" >
+85-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\0d4986914fdf6bde1752af76c15a615e\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+86            <meta-data
+86-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\0d4986914fdf6bde1752af76c15a615e\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+87-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\0d4986914fdf6bde1752af76c15a615e\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+88                android:value="androidx.startup" />
+88-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\0d4986914fdf6bde1752af76c15a615e\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\a2662366b52b764b615300e760253bac\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+90-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\a2662366b52b764b615300e760253bac\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+91                android:value="androidx.startup" />
+91-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\a2662366b52b764b615300e760253bac\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+94                android:value="androidx.startup" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+95        </provider>
+96
+97        <receiver
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+98            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+99            android:directBootAware="false"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+100            android:enabled="true"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+101            android:exported="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+102            android:permission="android.permission.DUMP" >
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+104                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+107                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+110                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+113                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chhw1\.gradle\caches\9.0.0\transforms\c1ee1ab2630b6172418c03e997e73fff\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+114            </intent-filter>
+115        </receiver>
+116    </application>
+117
+118</manifest>

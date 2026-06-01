@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_light_gray">#F5F6F8</color>
+    <color name="black">#FF000000</color>
+    <color name="btn_gray">#E5E5EA</color>
+    <color name="divider_color">#E0E0E0</color>
+    <color name="primary_blue">#28427B</color>
+    <color name="primary_blue_light">#EAF0F8</color>
+    <color name="sun_yellow">#FFB300</color>
+    <color name="text_dark">#2C2C2C</color>
+    <color name="text_light">#8E8E93</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="alarm_set_msg">Alarm set for %1$s</string>
+    <string name="app_name">YouTube Alarm</string>
+    <string name="dismiss_alarm_btn">Dismiss Alarm</string>
+    <string name="grant_permission_btn">Grant Permission</string>
+    <string name="permission_rationale_msg">Notification and Exact Alarm permissions are required for the alarm to work properly.</string>
+    <string name="set_alarm_btn">Set Alarm</string>
+    <string name="set_alarm_title">Set Alarm Time</string>
+    <string name="youtube_url_hint">Enter YouTube Video ID or URL</string>
+    <style name="DayCircleSelected">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:background">@drawable/bg_circle_day_selected</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginHorizontal">4dp</item>
+    </style>
+    <style name="DayCircleUnselected">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:background">@drawable/bg_circle_day_unselected</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/text_light</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginHorizontal">4dp</item>
+    </style>
+</resources>
